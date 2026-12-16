@@ -21,6 +21,10 @@ To check the results offline, run `python reproduce.py check` in [quoting-prepri
 | How were the checks scored, and which results were withdrawn? | [Grading code, registered designs and corrections](https://github.com/BentleyMoon/verifier-instruments) |
 | What happens to recall on longer lists after changing attention scores? | [Working paper and saved runs](https://github.com/BentleyMoon/learnable-curvature) · [Archived software](https://doi.org/10.5281/zenodo.24710474) |
 
+## Correction to the grokking study
+
+The original paper placed the crossover between sparse and dense models near a weight decay of 0.3. With 180 runs, the estimate at 50% sparsity ranged from 0.382 to 0.704 depending on the statistical model. [Correction, data and fitting code](https://github.com/BentleyMoon/BentleyMoon/tree/main/corrections/grokking) · [Original paper](https://doi.org/10.5281/zenodo.20025255)
+
 ## Software
 
 - [Values Commons](https://valuescommons.org/) ranks everyday choices using weights the reader sets. [Current formats](https://valuescommons.org/standard/) · [Source repository](https://github.com/BentleyMoon/conscious-consuming)

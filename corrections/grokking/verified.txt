@@ -1,0 +1,5 @@
+Events by sparsity: [(0, 35, 45), (0.5, 41, 45), (0.8, 36, 45), (0.95, 0, 45)]
+No recorded saturation: 8
+lognormal NLL 1035.4928 crossing at 50%, 80%: 0.38196 0.41973
+loglogistic NLL 1025.6636 crossing at 50%, 80%: 0.45605 0.50848
+weibull NLL 1013.3977 crossing at 50%, 80%: 0.70372 0.81385
