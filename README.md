@@ -8,7 +8,7 @@ Independent researcher in Seattle. These studies ask when a model can check anot
 
 On synthetic arithmetic problems with unfamiliar operations, Qwen2.5-1.5B solved 63% without quotes and 91% when trained to quote the instruction beside each step. The comparison used three training seeds. In a separate test the quoted model followed a misleading note in 114 of 120 replies.
 
-[Read the preprint](https://github.com/BentleyMoon/quoting-preprint/blob/main/paper.md) · [Inspect the saved replies](https://github.com/BentleyMoon/quoting-preprint/tree/main/replies)
+[Read the preprint](https://github.com/BentleyMoon/quoting-preprint/blob/main/paper.md) · [Cite version 1.1.0](https://doi.org/10.5281/zenodo.25316618) · [Inspect the saved replies](https://github.com/BentleyMoon/quoting-preprint/tree/main/replies)
 
 To check the results offline, run `python reproduce.py check` in [quoting-preprint](https://github.com/BentleyMoon/quoting-preprint). It uses the Python standard library. The check re-scores 34,195 of 34,200 solve replies from text. The paper shows how much the five clipped word-editing replies could change the result.
 
@@ -23,7 +23,7 @@ To check the results offline, run `python reproduce.py check` in [quoting-prepri
 
 ## Correction to the grokking study
 
-The original paper placed the crossover between sparse and dense models near a weight decay of 0.3. With 180 runs, the estimate at 50% sparsity ranged from 0.382 to 0.704 depending on the statistical model. Excluding the eight runs with no recorded start time left the estimates unchanged to six decimal places. [Correction, data and fitting code](https://github.com/BentleyMoon/BentleyMoon/tree/main/corrections/grokking) · [Original paper](https://doi.org/10.5281/zenodo.20025255)
+The original paper placed the crossover between sparse and dense models near a weight decay of 0.3. With 180 runs, the estimate at 50% sparsity ranged from 0.382 to 0.704 depending on the statistical model. Excluding the eight runs with no recorded start time left the estimates unchanged to six decimal places. [Correction, data and fitting code](https://github.com/BentleyMoon/BentleyMoon/tree/main/corrections/grokking) · [Archived correction](https://doi.org/10.5281/zenodo.25316682) · [Original paper](https://doi.org/10.5281/zenodo.20025255)
 
 ## Software
 
