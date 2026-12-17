@@ -1,0 +1,30 @@
+Sparsity   total   started   delays
+    0.00      45        45       35
+    0.50      45        45       41
+    0.80      45        45       36
+    0.95      45        37        0
+
+lognormal
+  Original (n=180) 0.381960 0.419733
+  Recorded start (n=172) 0.381960 0.419733
+  Event-bearing groups (n=135) 0.381960 0.419733
+  50% omit one label 0.313181 to 0.422447, percentiles 0.266822 to 0.517379, below .1 0, above 1 0, undefined 0
+  80% omit one label 0.394264 to 0.444545, percentiles 0.366910 to 0.500508, below .1 0, above 1 0, undefined 0
+  126 weight vectors, 3125 successful draws, 0 excluded draws
+
+loglogistic
+  Original (n=180) 0.456050 0.508484
+  Recorded start (n=172) 0.456050 0.508484
+  Event-bearing groups (n=135) 0.456050 0.508484
+  Excluded multiplicities (0, 0, 0, 0, 5) ordered draws 1 Boundary solution in an event-bearing group or scale
+  50% omit one label 0.356452 to 0.522589, percentiles 0.295982 to 0.715323, below .1 0, above 1 0, undefined 0
+  80% omit one label 0.463448 to 0.555315, percentiles 0.423712 to 0.667669, below .1 0, above 1 1, undefined 0
+  126 weight vectors, 3124 successful draws, 1 excluded draws
+
+weibull
+  Original (n=180) 0.703716 0.813852
+  Recorded start (n=172) 0.703716 0.813852
+  Event-bearing groups (n=135) 0.703716 0.813852
+  50% omit one label 0.582869 to 0.834415, percentiles 0.393932 to 1.959080, below .1 0, above 1 347, undefined 0
+  80% omit one label 0.704809 to 1.056575, percentiles 0.642674 to 1.695449, below .1 0, above 1 692, undefined 0
+  126 weight vectors, 3125 successful draws, 0 excluded draws

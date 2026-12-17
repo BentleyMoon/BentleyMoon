@@ -23,10 +23,11 @@ To check the results offline, run `python reproduce.py check` in [quoting-prepri
 
 ## Correction to the grokking study
 
-The original paper placed the crossover between sparse and dense models near a weight decay of 0.3. With 180 runs, the estimate at 50% sparsity ranged from 0.382 to 0.704 depending on the statistical model. [Correction, data and fitting code](https://github.com/BentleyMoon/BentleyMoon/tree/main/corrections/grokking) · [Original paper](https://doi.org/10.5281/zenodo.20025255)
+The original paper placed the crossover between sparse and dense models near a weight decay of 0.3. With 180 runs, the estimate at 50% sparsity ranged from 0.382 to 0.704 depending on the statistical model. Excluding the eight runs with no recorded start time left the estimates unchanged to six decimal places. [Correction, data and fitting code](https://github.com/BentleyMoon/BentleyMoon/tree/main/corrections/grokking) · [Original paper](https://doi.org/10.5281/zenodo.20025255)
 
 ## Software
 
+- [Between the Atoms of Consciousness](https://bentleymoon.github.io/atomsofconsciousness/) lets readers change the parameters of a simulated network and compare its performance on 12 tasks. [Source and benchmark data](https://github.com/BentleyMoon/atomsofconsciousness)
 - [Values Commons](https://valuescommons.org/) ranks everyday choices using weights the reader sets. [Current formats](https://valuescommons.org/standard/) · [Source repository](https://github.com/BentleyMoon/conscious-consuming)
 - [Lattice Commit](https://github.com/BentleyMoon/lattice-commit) keeps intermediate code changes when tests improve. [Python package](https://pypi.org/project/lattice-commit/)
 - [Governor](https://github.com/BentleyMoon/governor) routes requests by workload. The cost estimates use simulated pricing and one person’s ratings.
