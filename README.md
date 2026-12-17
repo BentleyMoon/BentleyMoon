@@ -12,6 +12,8 @@ On synthetic arithmetic problems with unfamiliar operations, Qwen2.5-1.5B solved
 
 To check the results offline, run `python reproduce.py check` in [quoting-preprint](https://github.com/BentleyMoon/quoting-preprint). It uses the Python standard library. The check re-scores 34,195 of 34,200 solve replies from text. The paper shows how much the five clipped word-editing replies could change the result.
 
+[Which problems improved in both rounds?](https://github.com/BentleyMoon/BentleyMoon/tree/main/analyses/quoting-arithmetic) An exploratory check compares the same 60 problems across six training seeds.
+
 ## Research code and data
 
 | Question | Evidence |

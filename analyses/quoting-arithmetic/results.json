@@ -1,0 +1,132 @@
+{
+  "Qwen": {
+    "0-2": {
+      "baseline": 114,
+      "quoted": 163,
+      "n": 180,
+      "improved": 28,
+      "tied": 31,
+      "worse": 1,
+      "paired_changes": {
+        "00": 14,
+        "01": 52,
+        "10": 3,
+        "11": 111
+      }
+    },
+    "3-5": {
+      "baseline": 119,
+      "quoted": 165,
+      "n": 180,
+      "improved": 27,
+      "tied": 31,
+      "worse": 2,
+      "paired_changes": {
+        "00": 12,
+        "01": 49,
+        "10": 3,
+        "11": 116
+      }
+    },
+    "0-5": {
+      "baseline": 233,
+      "quoted": 328,
+      "n": 360,
+      "improved": 36,
+      "tied": 22,
+      "worse": 2,
+      "paired_changes": {
+        "00": 26,
+        "01": 101,
+        "10": 6,
+        "11": 227
+      }
+    },
+    "by_block": {
+      "++": 18,
+      "+=": 9,
+      "+-": 1,
+      "=+": 9,
+      "==": 21,
+      "=-": 1,
+      "-+": 0,
+      "-=": 1,
+      "--": 0
+    },
+    "omit_one_seed": {
+      "minimum": 75,
+      "maximum": 81,
+      "n": 300
+    },
+    "omit_one_problem": {
+      "minimum": 89,
+      "maximum": 97,
+      "n": 354
+    }
+  },
+  "SmolLM": {
+    "0-2": {
+      "baseline": 13,
+      "quoted": 86,
+      "n": 180,
+      "improved": 31,
+      "tied": 29,
+      "worse": 0,
+      "paired_changes": {
+        "00": 93,
+        "01": 74,
+        "10": 1,
+        "11": 12
+      }
+    },
+    "3-5": {
+      "baseline": 19,
+      "quoted": 92,
+      "n": 180,
+      "improved": 30,
+      "tied": 27,
+      "worse": 3,
+      "paired_changes": {
+        "00": 84,
+        "01": 77,
+        "10": 4,
+        "11": 15
+      }
+    },
+    "0-5": {
+      "baseline": 32,
+      "quoted": 178,
+      "n": 360,
+      "improved": 33,
+      "tied": 24,
+      "worse": 3,
+      "paired_changes": {
+        "00": 177,
+        "01": 151,
+        "10": 5,
+        "11": 27
+      }
+    },
+    "by_block": {
+      "++": 28,
+      "+=": 3,
+      "+-": 0,
+      "=+": 2,
+      "==": 24,
+      "=-": 3,
+      "-+": 0,
+      "-=": 0,
+      "--": 0
+    },
+    "omit_one_seed": {
+      "minimum": 119,
+      "maximum": 125,
+      "n": 300
+    },
+    "omit_one_problem": {
+      "minimum": 140,
+      "maximum": 147,
+      "n": 354
+    }
+  }
+}
